@@ -49,7 +49,7 @@ def answer(n):
 
 print(answer(3))
 
-# Here a Typeerror rise.
+#  Here a Typeerror rise.
 
 # question 5
 
