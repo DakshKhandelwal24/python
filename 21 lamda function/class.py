@@ -8,3 +8,26 @@
 # print(check_marks(95))                    
 # check_num=lambda a :"even"if a%2==0 else"odd"
 # print(check_num(56))
+# words = ["apple", "kiwi", "banana", "fig"]
+
+# result = sorted(
+#     words,
+#     key=lambda word: len(word),
+#     reverse=True
+# )
+
+# print(result)
+
+# words=["apple","kiwi","banana","fig"]
+# result=sorted(words,key=lambda words:len(words))
+# print(result)
+
+words = ["apple", "kiwi", "banana", "fig"]
+
+result = sorted(
+    words,
+    key=lambda word: len(word),
+    reverse=True
+)
+
+print(result)
