@@ -29,5 +29,4 @@ result = sorted(
     key=lambda word: len(word),
     reverse=True
 )
-
 print(result)
