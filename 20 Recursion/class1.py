@@ -1,33 +1,46 @@
-# def show(n):
-#     if n == 0:
-#         print("End")
-#         return
+# # def show(n):
+# #     if n == 0:
+# #         print("End")
+# #         return
 
-#     print("Start", n)
-#     show(n - 1)
-#     print("Back", n)
+# #     print("Start", n)
+# #     show(n - 1)
+# #     print("Back", n)
 
-# # show(2)
-# x = "G"
-# def outer():
-#     x = "E"
-#     def inner():
-#         print(x)
-#     inner()
+# # # show(2)
+# # x = "G"
+# # def outer():
+# #     x = "E"
+# #     def inner():
+# #         print(x)
+# #     inner()
+# # # outer()
+# # def outer():
+# #     count = 0
+
+# #     def inner():
+# #         count = count + 1
+
+# #     inner()
+
 # # outer()
-# def outer():
-#     count = 0
+# x = 10
 
-#     def inner():
-#         count = count + 1
+# def demo():
+#     print(x)
+#     x = 20
 
-#     inner()
+# demo()
+# def answer(n):
+#     if n == 0:
+#         return 0
 
-# outer()
-x = 10
+#     return n + answer(n - 1)
 
-def demo():
-    print(x)
-    x = 20
+# print(answer(3))
+def stop_at_zero(n):
+    if n == 0:
+        return 
+    
 
-demo()
+    stop_at_zero(n)

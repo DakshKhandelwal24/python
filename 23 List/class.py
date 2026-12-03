@@ -34,9 +34,16 @@
 # print(remove_value)
 # print(numbers)
 
-number=[10,45,5,63]
+# number=[10,45,5,63]
 # number.sort()
 # print(number)
 # number.reverse()
 # print(number)
-print(number.count(0))
+# print(number.count(0))
+
+
+def mystery(n):
+    if n <= 1:
+        return n
+
+    return mystery(n - 1) + mystery(n - 2)
