@@ -32,4 +32,3 @@
 #     else:
 #         print("its a pallindrome")   
 #         break 
-str={"aabcca"}
