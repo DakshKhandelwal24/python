@@ -20,25 +20,25 @@
 # for key, value in student.items():
 #     print(key, value)
 
-word = "superman"
-result = ""
+# word = "superman"
+# result = ""
 
-while word:
-    smallest = word[0]
+# while word:
+#     smallest = word[0]
 
-    for ch in word:
-        if ord(ch) < ord(smallest):
-            smallest = ch
+#     for ch in word:
+#         if ord(ch) < ord(smallest):
+#             smallest = ch
 
-    result += smallest
-    word = word.replace(smallest, "", 1)
+#     result += smallest
+#     word = word.replace(smallest, "", 1)
 
-print(result)
+# print(result)
 
-word = "superman"
-result = ""
-while word :
-    smallest = word[0]
+# word = "superman"
+# result = ""
+# while word :
+#     smallest = word[0]
 
-    for ch in word :
-        if ord(ch)< word(smallest)
+#     for ch in word :
+#         if ord(ch)< word(smallest)
