@@ -1,0 +1,6 @@
+file = open("practise.txt", "r", encoding="utf-8")
+print(repr(file.readline()))
+print(repr(file.readline()))
+print(repr(file.readline()))
+print(repr(file.readline()))
+file.close()

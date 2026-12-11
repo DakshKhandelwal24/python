@@ -1,0 +1,3 @@
+hello
+welcome to the python class
+this is the last topic i am studying in python
