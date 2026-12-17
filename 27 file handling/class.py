@@ -40,12 +40,22 @@
 #         print(num, "is a prime number")
 #     else:
 #         print(num, "is not a prime number")
-import json
+# import json
 
-with open('student.json', 'r', encoding='utf-8') as file:
-    student = json.load(file)
+# with open('student.json', 'r', encoding='utf-8') as file:
+#     student = json.load(file)
 
-print(student['name'])
-print(student['marks'])
-print(student['passed'])
-print(student['remark'])
+# print(student['name'])
+# print(student['marks'])
+# print(student['passed'])
+# print(student['remark'])
+
+# with open('story.txt', 'r', encoding='utf-8') as file:
+#     lines = file.readlines()
+#     print(len(lines))
+
+import csv
+with open('data.txt',"r",encoding="utf-8",) as file:
+    reader=csv.reader(file)
+    for i in reader:
+        print(reader)
