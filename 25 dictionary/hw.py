@@ -130,9 +130,73 @@
 
 
 
-# student={"name": "asha","age":19}
-# print(student)
-a={
-    "name":"asha"
-    "age" : 19
-}
+# # student={"name": "asha","age":19}
+# # print(student)
+# # a={
+# #     "name":"asha"
+# #     "age" : 19
+# # }
+# import math
+
+# num = 29
+
+# if num <= 1:
+#     is_prime = False
+# else:
+#     is_prime = True
+#     for i in range(2, math.isqrt(num) + 1):
+#         if num % i == 0:
+#             is_prime = False
+#             break
+
+# if is_prime:
+#     print(f"{num} is a prime number")
+# else:
+#     print(f"{num} is not a prime number")
+
+
+# student={"name":"ravi","city":"pune"}
+# print(student["city"])
+
+
+# p={'item': 'pen', 'price': 10}
+# p['price']=15
+# print(p)
+
+# a={"name":"mina",}
+# a["cource"]="python"
+# print(a)
+
+# a={'red': '#f00', 'green': '#0f0', 'blue': '#00f'}
+# a.pop("green")
+# print(a)
+# subject={'Math': 90, 'Science': 85, 'English': 88}
+# for ch,chr in subject.items():
+#     print(ch,chr)
+# words = input("Enter words: ")
+
+# count = {}
+
+# for word in words:
+#     if word not in count:
+#         count[word] = 1
+#     else:
+#         count[word] += 1
+
+# print(count)
+
+
+
+
+# names= input("enter any word of your choice :- ")
+
+# count={}
+# for name in names:
+#     if name not in count:
+#         count[name] = 1
+#     else:
+#         count[name] +=1
+
+# print(count)
+
+# Problem Statement: Given two dictionaries, combine them and print the result. If a key appears in both, use the value from the second dictionary. Input:

@@ -7,6 +7,10 @@
 # print("First:",num[0],"Second:",num[-1])
 
 
+num=[]
+length=int(input("enter your length: "))
+for i in range(length):
+    a=num.append(int(input("enter your list integer: ")))
 # 2
 # num=[]
 # length=int(input("enter your length: "))

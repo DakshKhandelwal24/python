@@ -104,6 +104,12 @@
 # result1=result-(set1&set2&set3)
 # print(result1)
 
+# def is_palindrome(text):
+#     return text == text[::-1]
+
+# # Example
+# print(is_palindrome("madam"))  # True
+# print(is_palindrome("hello"))  # False
 
 
 
@@ -146,4 +152,13 @@
 # set3={3,4,5}
 # result = (set1&set2) | (set2&set3) | (set3&set1)
 # print(result)
+# text=input("enter any thing :- ")
+# def is_palindrome(text):
+#     return text == text[::-1]
+# if text==text[::-1]:
+#       print("its a pallindrome")
+# else:
+#      print("its not a pallindrome")  
 
+# person = dict(name="Arun", age=19)
+# print(person["name"])
