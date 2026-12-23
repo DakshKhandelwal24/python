@@ -67,3 +67,51 @@
 #     print(f"Average: {total / total3}")
 # else:
 #     print("No marks available")
+  
+
+
+# Question 9
+# with open("source.txt","r",encoding="utf-8")as file:
+#     data=file.read()
+
+# with open("destination.txt","r",encoding="utf-8")as file2:
+#     file2.write(content)
+
+# Question 10        
+# with open("marks.txt","r",encoding="utf-8")as file:
+#     print(file.read())
+
+# Question 11
+
+# with open("number.txt","r",encoding="utf-8")as file:
+#     numbers=file.readline()
+# with open("even.txt","w",encoding="utf-8")as file:
+#     for i in range:
+#         if i.strip() != "":
+#             numbers=int(i)
+#             if i%2==0:
+#                 even.   
+
+
+# with open("numbers.txt", "r", encoding="utf-8") as file11:
+#     numbers = file11.readlines()
+
+# with open("even.txt", "w", encoding="utf-8") as even_file:
+#     with open("odd.txt", "w", encoding="utf-8") as odd_file:
+#         for line in numbers:
+#             if line.strip() != "":
+#                 number = int(line)
+#                 if number % 2 == 0:
+#                     even_file.write(str(number) + "\n")
+#                 else:
+#                     odd_file.write(str(number) + "\n")
+
+# question number 11 wapis se kar na h 
+
+# Question 12
+with open("raw.txt","r",encoding="utf-8")as file:
+    data =(file.readlines())
+    with open("clean.txt","w",encoding="utf-8")as file2:
+        for i in data:
+            if i.strip() != "":
+                file2.write(i)

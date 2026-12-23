@@ -64,3 +64,19 @@
 
 # SYNATX FOR jSON
 # json.dump(data,file,indent=4,ensure_ascii=false)
+
+
+# import json,csv
+# with open("data.csv","r",encoding="utf-8")as file:
+#     data=json.load(file)
+#     all_rows=[]
+#     all_rows.append(data[0].keys())
+#     for j in data:
+#         all_rows.append(j.value())
+
+# with open("output.csv","w",encoding="utf-8")as file:
+#     write=csv.writer(file)
+#     write.writerows(all_rows)        
+
+
+                                                                                                     
