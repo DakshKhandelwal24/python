@@ -199,10 +199,74 @@
 # print("Highest Total Marks:", highest_total)
 
 # Question 13
-products = {
-    "Laptop": 10,
-    "Mouse": 25,
-    "Keyboard": 15,
-    "Monitor": 8,
-    "Headphones": 20
-}
+# total = 0
+# products = {
+#     "Laptop": 10,
+#     "Mouse": 25,
+#     "Keyboard": 15,
+#     "Monitor": 8,
+#     "Headphones": 20
+# }
+# for key,value in products.items():
+#     if value > 10:
+#         print(key, value)
+
+# for value in products.values():
+#     total = total + value
+# print(f'total stock of all items is {total}')        
+
+
+# Questiion 14
+
+# contacts = {
+#     "Rahul": "9876543210",
+#     "Aisha": "9876543211",
+#     "Meena": "9876543212",
+#     "Rohan": "9876543213"
+# }
+
+# while True:
+
+#     match input("""
+#     ----- CONTACT MENU -----
+#     1. Search a contact
+#     2. Show all names
+#     3. Show all contacts
+#     4. Delete all contacts
+#     5. Exit
+
+#     Enter your choice: 
+#     """):
+
+#         case "1":
+#             name = input("Enter name: ")
+#             print(contacts.get(name, "Contact not found"))
+
+#         case "2":
+#             print(contacts.keys())
+
+#         case "3":
+#             print(contacts.items())
+
+#         case "4":
+#             contacts.clear()
+#             print("All contacts deleted!")
+
+#         case "5":
+#             print("Exiting program...")
+#             break
+
+#         case _:
+#             print("Invalid choice!")
+
+
+
+
+
+
+
+
+
+
+
+
