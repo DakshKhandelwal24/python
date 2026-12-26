@@ -225,3 +225,204 @@
 
 # print("Most visitors =", highest)
 # print("Number of days =", count)
+
+
+# Question 14
+
+
+# list=[150, 120, 180, 120, 160]
+# lowest=int(list[0])
+# count=0
+# for i in list:
+#     if i <lowest:
+#         lowest = i
+# for i in list:
+#     if i == lowest:
+#         count = count + 1    
+# print("lowest price = ",lowest)
+# print("ticket = ",count ) 
+# 
+# bhoot jada dhayan i= lowest matt kar dena always lowest = i bhoot jada farak aata ha
+
+
+
+# Question 15
+# list = [145, 160, 155, 160, 148]
+# longest_jump= int(list[0])
+# count = 0
+# for i in list:
+#     if i > longest_jump:
+#         longest_jump = i
+# for i in list :
+#     if i == longest_jump:
+#         count = count + 1
+# print("longest_jump ",longest_jump)
+# print("count = ",count)        
+
+
+
+# Question 16
+# list =[58, 54, 56, 54, 60, 54]
+# count = 0
+# fastest_time=int(list[0])
+# for i in list :
+#     if i < fastest_time:
+#         fastest_time = i
+# for i in list:
+#     if i == fastest_time:
+#         count = count + 1
+# print("fastest time ",fastest_time)
+# print("count = ",count)       
+                
+
+
+# Question 17
+# set1= {9, 3 ,9 ,1, 3, 5}
+# a=list(set1)
+# a.sort()
+# for i in a:
+#     print(i , end = " ")
+
+# Yaad rakh na bhai list wala meathod isma aasa hua ki aak variable list ko set ma dala and then sort fir to loop laga ka value nikal li
+
+
+
+
+# Qouestion 18
+# set2 = {"Pune", "Surat", "Pune" ,"Kalol" ,"Surat"}
+# print(len(set2))
+
+
+# meathod 2
+
+# cities = {"Pune", "Surat", "Pune" ,"Kalol" ,"Surat"}
+# print("Cities =", len(cities))
+
+
+
+# Question 19
+# seats = {5, 9 ,12, 15}
+# target = int(input())
+
+# if target in seats:
+#     print("Booked")
+# else:
+#     print("Available")
+
+
+# Question 20
+# count = 0
+# b=set()
+
+# a=["10","20","10","30","20","10"]
+# for i in a:
+#     c=len(b)
+#     b.add(i)
+#     if c == len(b):
+#         count+=1
+# print(count)
+
+
+
+# Question 21
+
+
+# setA={"chess" ,"music" ,"cricket"}
+# setB={"music" ,"dance", "chess", "chess"}
+# C = setA.intersection(setB)
+# print(len(C))
+
+
+# Question 22
+
+
+# setA={11 ,12, 13, 12}
+# setB={13 ,14 ,15}
+# print(len(setA.union(setB)))
+
+
+# Question 23
+
+
+# setA={41 ,42 ,41 ,43 ,42 ,44 ,45}
+# print("total number of reader = ",len(setA))
+
+
+# Question 24
+
+# target=int(input("enter a number"))
+# setA={701 ,703 ,707, 709}
+# if target in setA:
+#     print("present")
+# else:
+#     print("pending")   
+# 
+# 
+#  
+
+# Question 31
+
+# tupple=(14, 8 ,20 ,9)
+# first,*middle,last=tupple
+# print(first)
+# print(last)
+
+
+
+
+# Question 32
+
+
+# A=(15, 8 ,2026)
+# first,middle,last=A
+# print("day = ",first)
+# print("month = ",middle)
+# print("year = ", last)
+
+
+# Question 33
+
+
+# A=(4 ,7 ,2 ,8 ,9)
+# print(A[0:3:1])
+
+
+
+# Question 34
+
+
+# count = 0
+# A = (7, 8, 9, 8, 6, 8)
+# target=8
+# for i in A:
+#     if target == i:
+#         count=count+ 1
+# print("pairs =",count)        
+
+
+# Question 35
+
+
+# A=(20, 40, 60, 40)
+# target=40
+# if target in A:
+#         print("Index = ",A.index(target))
+# else:
+#         print("-1")    
+
+
+
+# Question 36
+# tuple=(32 ,25 ,29 ,25, 31)
+# shortest=tuple[0]
+# count=0
+# for i in tuple:
+#     if i<shortest:
+#       shortest = i  
+# for i in tuple:
+#     if shortest == i:       
+#         count = count + 1
+# print("shortest time =",shortest)
+# print("diliveries = ",count)
+
+
