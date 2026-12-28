@@ -1,19 +1,11 @@
 # Question 1
 
-# a = "Room 12-B!"
+# text = "Room 12-B!"
 # count = 0
-# for char in a:
-#     if (char>= "a" and char<= "z") or (char>= "A" and char<= "Z"):
-#         count = count + 1 
-# print("letter = ", count)        
-
-# and second aproch is .isalpha() which is used to count letter  
-# n="Room 12-B!"
-# count = 0
-# for i in n:
-#     if (i.isalpha()):
-#         count = count + 1
-# print(count)         
+# for char in text:
+#     if char.isalpha():
+#         count += 1
+# print("letter =", count)  # Output: 5
 
 # Question 2 
 # string="Bus 24 at 9"
@@ -426,3 +418,84 @@
 # print("diliveries = ",count)
 
 
+# Question 25
+
+
+# student=['Riya','Aman', 'Neha']
+# marks=[78, 91 ,84]
+# data={}
+# for i in range(len(student)):
+#     data[student[i]]=marks[i]
+# print(data.get("Neha","not found"))
+
+
+# Approach --> sab sa phala list ma data store kara fir lenght ka hisab se loop chalaya thne data = marks[i] and then data kar k jo dictionary baai thi usma value store karai then print kara dia data
+
+
+# Question 29
+
+
+# color = "red blue red green blue red".split()
+# data={}
+# for i in color:
+#     if i in data:
+#         data[i] += 1
+#     else:
+#         data[i]=1           
+# for i in data:
+#     print(i,"=",data[i])        
+      
+
+
+# Question 30
+
+
+# a="Asha Ravi Asha Mira Ravi Asha".split()
+# data={}
+# for i in a:
+#     if i in data:
+#         data[i] += 1
+#     else :
+#         data[i]=1
+# print(f'votes = ',data.get("Ravi"))            
+
+
+# Question 28
+
+
+# names = "Ira Dev Noor".split()
+# scores = "75 88 93".split()
+
+# students = {}
+
+# for i in range(len(names)):
+#     students[names[i]] = int(scores[i])
+
+# highest_score = 0
+# highest_name = ""
+
+# for name, score in students.items():
+#     if score > highest_score:
+#         highest_score = score
+#         highest_name = name
+
+# print(highest_name, highest_score)
+
+
+
+# question 27
+
+
+# products = input().split()
+# quantities = input().split()
+
+# stock = {}
+
+# for i in range(len(products)):
+#     stock[products[i]] = int(quantities[i])
+
+# product, received = input().split()
+
+# stock[product] = stock[product] + int(received)
+
+# print(stock[product])
